@@ -1,0 +1,84 @@
+
+@import './fonts.css';
+@import './tailwind.css';
+
+/* ============================================
+   MindPixels Intelligence System — Refined High-Contrast
+   ============================================ */
+
+body {
+  background-color: #DBECF4;
+  color: #0f172a; /* Slate 900 instead of pure black */
+  font-family: 'Inter', 'Poppins', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+/* Refined Brutalist Card Utility */
+.glass-card {
+  background-color: #ffffff;
+  border: 1.5px solid #0f172a; /* Thinner border */
+  box-shadow: 4px 4px 0px 0px rgba(15, 23, 42, 0.1); /* Softer, translucent shadow */
+  border-radius: 1rem; /* More rounded again */
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0px 0px rgba(15, 23, 42, 0.15);
+  border-color: #2563eb; /* Subtle blue highlight on hover */
+}
+
+/* Animated Pulse */
+@keyframes pulse-soft {
+  0%   { transform: scale(1);   opacity: 0.1; }
+  50%  { transform: scale(1.05); opacity: 0.05; }
+  100% { transform: scale(1);   opacity: 0.1; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s infinite ease-in-out;
+}
+
+/* Page fade-in */
+@keyframes page-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+#root {
+  animation: page-in 0.8s ease-out forwards;
+}
+
+/* Global utility for sleek borders */
+.border-main {
+  border: 1.5px solid #0f172a !important;
+}
+
+.shadow-main {
+  box-shadow: 4px 4px 0px 0px rgba(15, 23, 42, 0.1) !important;
+}
+
+/* AI Assistant Indicator Animations */
+@keyframes assistant-pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes breath-glow {
+  0%, 100% { opacity: 0.2; transform: scale(1); filter: blur(8px); }
+  50% { opacity: 0.4; transform: scale(1.2); filter: blur(12px); }
+}
+
+.animate-assistant-pulse {
+  animation: assistant-pulse 3s infinite ease-in-out;
+}
+
+.animate-breath-glow {
+  animation: breath-glow 4s infinite ease-in-out;
+}
